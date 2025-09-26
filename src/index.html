@@ -5,9 +5,97 @@
         <meta http-equiv="x-ua-compatible" content="ie=edge">
         <meta name="viewport" content="width=device-width, initial-scale=1.0">
         <title>MP1</title>
+
+        <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.2/css/all.min.css"/>
     </head>
+
     <body>
-        <h1>Hello World! Welcome to MP1!</h1>
-        <img src="assets/image.jpg">
+        <div id="modal" class="is-hidden">
+            <div id="modal-wrapper">
+                <button id="modal-close">X</button>
+                <div id="cart-grid">
+                    <a class="cart-image" href="#">
+                        <img src="assets/car1.jpeg">
+                    </a>
+                    <a class="cart-image" href="#">
+                        <img src="assets/car2.jpeg">
+                    </a>
+                </div>
+            </div>
+        </div>
+
+
+        <div id="navbar">
+            <div id="nav-wrapper">
+                <nav class="nav-links">
+                    <a href="#decks" class="nav-link active highlightable-link decks-class">Decks</a>
+                    <a href="#gallery" class="nav-link inactive highlightable-link gallery-class">Gallery</a>
+                    <a href="#" id="open-cart" class="nav-link">Cart</a>
+                </nav>
+            </div>
+        </div>
+
+        <header id="header-full">
+            <h1>Premium Playing Cards</h1>
+        </header>
+
+        <div id="bg-image"></div>
+
+        <section class="three-cols highlightable" id="decks">
+            <div id="three-cols-wrapper">
+                <div class="grid">
+                    <div class="col-3">
+                        <p>Lorem ipsum dolor sit amet, consectetur adipisicing elit. Tenetur eum dolorum, consequatur autem magnam id consectetur iusto unde aliquid animi incidunt molestiae eligendi voluptatibus eos dicta earum perspiciatis delectus voluptate. Lorem ipsum, dolor sit amet consectetur adipisicing elit. Suscipit doloribus tempore harum eos tempora dicta odit necessitatibus eveniet illo. Excepturi quisquam libero, debitis sapiente in nostrum cumque commodi accusantium officia.</p>
+                        <p>Lorem ipsum dolor sit amet, consectetur adipisicing elit. Tenetur eum dolorum, consequatur autem magnam id consectetur iusto unde aliquid animi incidunt molestiae eligendi voluptatibus eos dicta earum perspiciatis delectus voluptate. Lorem ipsum, dolor sit amet consectetur adipisicing elit. Suscipit doloribus tempore harum eos tempora dicta odit necessitatibus eveniet illo. Excepturi quisquam libero, debitis sapiente in nostrum cumque commodi accusantium officia.</p>
+                    </div>
+                    <div class="col-3">
+                        <p>Lorem ipsum dolor sit, amet consectetur adipisicing elit. Nisi eaque omnis laudantium at alias provident ipsa quidem voluptas vitae velit repellat quam ut, ullam, totam adipisci delectus laboriosam quasi. Tenetur? Lorem ipsum, dolor sit amet consectetur adipisicing elit. Minus enim nulla quo atque quos! Quos quibusdam expedita incidunt, minus obcaecati est eum natus impedit dolor assumenda eius soluta asperiores nemo.</p>
+                        <p>Lorem ipsum dolor sit, amet consectetur adipisicing elit. Nisi eaque omnis laudantium at alias provident ipsa quidem voluptas vitae velit repellat quam ut, ullam, totam adipisci delectus laboriosam quasi. Tenetur? Lorem ipsum, dolor sit amet consectetur adipisicing elit. Minus enim nulla quo atque quos! Quos quibusdam expedita incidunt, minus obcaecati est eum natus impedit dolor assumenda eius soluta asperiores nemo.</p>
+                    </div>
+                    <div class="col-3">
+                        <p>Lorem ipsum dolor sit amet consectetur adipisicing elit. A, placeat, facilis qui ipsa repellat quasi aut, ipsam natus incidunt earum expedita dolorem impedit voluptate. Ea quasi provident consequatur ipsum at? Lorem ipsum dolor sit amet consectetur adipisicing elit. Saepe nobis sapiente nulla quisquam deserunt cupiditate qui reiciendis dignissimos. Nisi vero labore ab, molestiae alias nesciunt. Ullam, debitis! Nemo, harum voluptatibus.</p>
+                        <p>Lorem ipsum dolor sit amet consectetur adipisicing elit. A, placeat, facilis qui ipsa repellat quasi aut, ipsam natus incidunt earum expedita dolorem impedit voluptate. Ea quasi provident consequatur ipsum at? Lorem ipsum dolor sit amet consectetur adipisicing elit. Saepe nobis sapiente nulla quisquam deserunt cupiditate qui reiciendis dignissimos. Nisi vero labore ab, molestiae alias nesciunt. Ullam, debitis! Nemo, harum voluptatibus.</p>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <section id="gallery" class="carousel highlightable">
+            <button class="carousel-btn" id="car-btn-prev">
+                <span><</span>
+            </button>
+
+            <div class="carousel-track" id="about-track">
+                <div class="car-slide">
+                    <video autoplay muted loop playsinline preload="metadata">
+                        <source src="assets/car3.mp4" type="video/mp4">
+                    </video>
+                </div>
+                <div class="car-slide is-hidden"><img src="assets/car1.jpeg"></div>
+                <div class="car-slide is-hidden"><img src="assets/car2.jpeg"></div>
+            </div>
+
+            <button class="carousel-btn" id="car-btn-next">
+                <span>></span>
+            </button>
+        </section>
+
+        <section id="contact" class="footer">
+            <div class="footer-wrapper">
+                <div class="footer-grid">
+                    <div class="socials">
+                        <a class="social-link" href="#">
+                            <i class="fa-brands fa-instagram"></i>
+                        </a>
+                        <a class="social-link" href="#">
+                            <i class="fa-brands fa-x-twitter"></i>
+                        </a>
+                        <a class="social-link" href="#">
+                            <i class="fa-brands fa-linkedin-in"></i>
+                        </a>
+                    </div>
+                </div>
+            </div>
+        </section>
     </body>
 </html>
